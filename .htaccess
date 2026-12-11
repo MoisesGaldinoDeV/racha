@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(poll-lib\.php|poll-section\.php|gallery-section\.php|highlights\.php|club-lib\.php|radio-section\.php|media\.php|config\.php|bootstrap\.php|schema\.sql|README\.md|football-feed\.php|football-section\.php)$">
+Require all denied
+</FilesMatch>
